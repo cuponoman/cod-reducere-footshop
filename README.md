@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cod reducere Footshop](https://cuponoman.ro/magazin/footshop), [voucher Footshop](https://cuponoman.ro/magazin/footshop), [cupon Footshop](https://cuponoman.ro/magazin/footshop), [cod promotional Footshop](https://cuponoman.ro/magazin/footshop) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/footshop](https://cuponoman.ro/magazin/footshop)...
