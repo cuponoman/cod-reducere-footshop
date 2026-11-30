@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-footshop",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Footshop",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "footshop",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-footshop.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/footshop"
+}
